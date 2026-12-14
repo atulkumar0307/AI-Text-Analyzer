@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://ai-text-analyzer-onq5.onrender.com/:path*"
+    }
+  ]
+}
